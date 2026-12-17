@@ -1,39 +1,77 @@
 # Cybersecurity Studies 🔐
 
-Repositório dedicado à organização e documentação dos meus estudos em **Cibersegurança e Segurança da Informação**.
+Olá! Eu sou **Thiago Nabiça**, profissional em desenvolvimento na área de **Segurança da Informação**, com foco em **governança corporativa** e na norma **ISO/IEC 27001**.
 
-O objetivo deste espaço é registrar conhecimentos, conceitos, resumos e aprendizados desenvolvidos ao longo da minha formação profissional.
+Este repositório reúne meus estudos, anotações e aprendizados ao longo da minha formação — organizado por temas, do fundamento à governança.
 
-## 📚 Conteúdos
+---
 
-- [Fundamentos de Segurança da Informação](fundamentos/principios-da-seguranca.md)
-- [Tríade CIA](fundamentos/cia-triad.md)
-- [Ameaças e riscos em Cibersegurança](fundamentos/tipos-de-ameacas.md)
-- [Fundamentos de Redes para Segurança](redes/tcp-ip.md)
-- [DNS e Segurança](redes/dns.md)
-- [Firewalls](redes/firewall.md)
-- [Ciclo de Resposta a Incidentes](incidentes/ciclo-de-resposta.md)
-- [Classificação de Incidentes](incidentes/classificacao-de-incidentes.md)
+## 🗂️ Estrutura do repositório
 
-## 🎯 Objetivo
+| Pasta | Conteúdo |
+|---|---|
+| [`fundamentos/`](fundamentos/) | Conceitos-base: tríade CIA, princípios da segurança e tipos de ameaças |
+| [`redes/`](redes/) | Fundamentos de redes: TCP/IP, DNS e firewall |
+| [`incidentes/`](incidentes/) | Gestão de incidentes: classificação e ciclo de resposta |
+| [`phishing-simulation/`](phishing-simulation/) | Simulações de phishing e conscientização de usuários |
+| [`iso-27001/`](iso-27001/) | **Meu foco profissional:** Sistema de Gestão de Segurança da Informação (SGSI) |
+| [`governanca/`](governanca/) | Governança, riscos e conformidade (GRC) |
 
-Este repositório funciona como um portfólio de estudos e como uma forma de acompanhar minha evolução na área de Segurança da Informação.
+---
 
-Os conteúdos são desenvolvidos para fins educacionais e serão atualizados conforme novos conhecimentos e experiências forem adquiridos.
+## 📚 Fundamentos
 
-## 🧭 Áreas de interesse
+- [Tríade CIA — Confidencialidade, Integridade e Disponibilidade](fundamentos/cia-triad.md)
+- [Princípios da segurança da informação](fundamentos/principios-da-seguranca.md)
+- [Tipos de ameaças](fundamentos/tipos-de-ameacas.md)
 
-- Cybersecurity
-- Segurança da Informação
-- Segurança de Redes
-- Infraestrutura
-- Microsoft Security
-- Gestão de Vulnerabilidades
-- Resposta a Incidentes
-- Governança e Segurança
+## 🌐 Redes
 
-## 📌 Status
+- [Modelo TCP/IP](redes/tcp-ip.md)
+- [DNS — Domain Name System](redes/dns.md)
+- [Firewall](redes/firewall.md)
 
-🚧 Repositório em desenvolvimento.
+## 🚨 Incidentes
 
-> Os materiais aqui publicados representam estudos e anotações pessoais. Informações confidenciais, documentos internos ou dados de empresas não fazem parte deste repositório.
+- [Classificação de incidentes](incidentes/classificacao-de-incidentes.md)
+- [Ciclo de resposta a incidentes](incidentes/ciclo-de-resposta.md)
+
+## 🎣 Simulações de phishing
+
+- [Visão geral](phishing-simulation/README.md)
+- [Fundamentos](phishing-simulation/fundamentos.md)
+- [Processo defensivo](phishing-simulation/processo-defensivo.md)
+
+## 📋 ISO/IEC 27001 — foco principal
+
+- [O que é a ISO/IEC 27001 e o SGSI](iso-27001/o-que-e-a-iso-27001.md)
+- [Estrutura da norma: cláusulas 4 a 10](iso-27001/estrutura-da-norma.md)
+- [Anexo A: os 93 controles](iso-27001/anexo-a-controles.md)
+- [Gestão de riscos e Declaração de Aplicabilidade (SoA)](iso-27001/gestao-de-riscos-e-soa.md)
+- [Auditoria interna e melhoria contínua](iso-27001/auditoria-interna.md)
+
+## 🏛️ Governança
+
+- [Governança de segurança da informação](governanca/governanca-de-seguranca.md)
+- [Políticas de segurança da informação](governanca/politicas-de-seguranca.md)
+
+---
+
+## 🎯 Minha trilha de estudos
+
+- [x] Fundamentos de segurança da informação
+- [x] Fundamentos de redes
+- [x] Resposta a incidentes
+- [x] Simulações de phishing e conscientização
+- [ ] ISO/IEC 27001:2022 — aprofundamento (cláusulas, Anexo A, SoA)
+- [ ] Certificação EXIN Information Security Foundation (ISFS)
+- [ ] Formação de auditor interno ISO 27001
+- [ ] LGPD e privacidade de dados
+
+## 🔗 Outros projetos
+
+- [Ataque de força bruta com Kali Linux e Medusa](https://github.com/tbarbante/ataque-forca-bruta-medusa-kali) — laboratório controlado com Metasploitable 2 e DVWA
+
+---
+
+> 📌 Repositório em constante evolução, conforme avanço nos estudos e na prática profissional.
